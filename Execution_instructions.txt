@@ -1,0 +1,8 @@
+Steps to execute the application
+
+1.Please download the executable jar file to local machine
+2. Open the command prompt and navigate to the jar location downloaded right now
+3. Run the command "java -jar CodingExercise_Solution.jar"
+4. Application will prompt for input file path
+5. Please provide the file location details
+6. File details will be processed and the output will be displayed for the given requirements
